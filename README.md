@@ -1,4 +1,6 @@
 # final-project-the-critical-reviewers
+Collaborators: Sam Weiss, Akshay Mehta, Korgan Atillasoy
+
 final-project-the-critical-reviewers created by GitHub Classroom
 Tech Report:
 We have 1414 data entries, which we believe will be plenty of data to perform the analysis that we would like to perform. Since we only were able to scrape 2023 data, 
