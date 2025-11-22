@@ -1,0 +1,108 @@
+## Complete Data Specification
+
+I. Where the review metrics are from
+
+The review metrics in this file were collected from multiple sources.
+
+II. Format of the clues
+
+Each line in the file contains one complete review. When clues required for analysis are empty (NULL or N/A), we simply ignored those data points. These did not generally make up a significant portion of the data. Below is an example of some key metrics(attributes):
+
+1. non-concs (Recommended to Non-concentrators)
+   Type of Data: Numeric (Likely a rating scale)
+   Default Value: NaN (Indicating not applicable or not provided)
+   Range of Value: 1 to 5 (Assuming a 5-point scale based on the data preview)
+   Distribution Analysis: Could indicate the general appeal of the course to those outside the primary discipline.
+   Unique: No
+   Duplicate Detection: Not used directly but could help in contextual analysis.
+   Required: No, as indicated by the presence of NaN values.
+   Analysis Use: Assessing the course's accessibility and relevance to a broader student population.
+   Sensitive Information: No
+
+2. difficult (Course Assessment - Course was difficult)
+   Type of Data: Numeric (Rating scale)
+   Default Value: NaN
+   Range of Value: 1 to 5
+   Distribution Analysis: Provides insights into perceived course difficulty.
+   Unique: No
+   Duplicate Detection: Not used for duplicate detection.
+   Required: No
+   Analysis Use: To evaluate and compare course difficulty levels.
+   Sensitive Information: No
+
+3. class-materials (Course Assessment - Class materials were useful)
+   Type of Data: Numeric (Rating scale)
+   Default Value: NaN
+   Range of Value: 1 to 5
+   Distribution Analysis: Reflects the perceived utility of provided materials.
+   Unique: No
+   Duplicate Detection: Not used for duplicate detection.
+   Required: No
+   Analysis Use: Analyzing the effectiveness and quality of class materials.
+   Sensitive Information: No
+
+4. grading-fairness (Course Assessment - Grading policy was clear and fair)
+   Type of Data: Numeric (Rating scale)
+   Default Value: NaN
+   Range of Value: 1 to 5
+   Distribution Analysis: Gauges student perceptions of grading fairness.
+   Unique: No
+   Duplicate Detection: Not used for duplicate detection.
+   Required: No
+   Analysis Use: To assess the transparency and equity of grading policies.
+   Sensitive Information: No
+
+5. effective (Instructor Assessment - Presented material effectively)
+   Type of Data: Numeric (Rating scale)
+   Default Value: NaN
+   Range of Value: 1 to 5
+   Distribution Analysis: Measures instructor's effectiveness in delivering course content.
+   Unique: No
+   Duplicate Detection: Not used for duplicate detection.
+   Required: No
+   Analysis Use: Evaluating the instructional quality and its impact on learning.
+   Sensitive Information: No
+
+6. passionate (Instructor Assessment - Passionate about material)
+   Type of Data: Numeric (Rating scale)
+   Default Value: NaN
+   Range of Value: 1 to 5
+   Distribution Analysis: Indicates instructor enthusiasm and its influence on the classroom environment.
+   Unique: No
+   Duplicate Detection: Not used for duplicate detection.
+   Required: No
+   Analysis Use: Understanding the role of instructor passion in student engagement and satisfaction.
+   Sensitive Information: No
+
+7. averagehours (How many hours per week did you spend outside of class? - Average)
+   Type of Data: Numeric
+   Default Value: NaN
+   Range of Value: Varies widely, depending on student engagement and course demands.
+   Distribution Analysis: Expected to vary; useful for assessing workload and time management.
+   Unique: No
+   Duplicate Detection: Not used for duplicate detection.
+   Required: No
+   Analysis Use: To correlate outside class hours with academic performance and student well-being.
+   Sensitive Information: No
+
+8. subject (Subject Code)
+   Type of Data: Text (Alphanumeric code)
+   Default Value: Not Applicable
+   Range of Value: Defined by the institution's subject catalog.
+   Distribution Analysis: Reflects the academic diversity and areas of study.
+   Unique: No, but specific to each course offering.
+   Duplicate Detection: Used in combination with course-id for unique course identification.
+   Required: Yes
+   Analysis Use: Categorizing and analyzing course reviews by academic discipline.
+   Sensitive Information: No
+
+9. concs (Do they concentrate in the Subject)
+   Type of Data: Text (Alphanumeric code)
+   Default Value: Not Applicable
+   Range of Value: C -> concentrator, N -> non-concentrator, D -> undecided
+   Distribution Analysis: Reflects which students who took this class are considering concentrating in it or not.
+   Unique: No
+   Duplicate Detection: Not used for duplicate detection.
+   Required: Yes
+   Analysis Use: Categorizing and analyzing course based on if a student is a concentrator or not.
+   Sensitive Information: No
